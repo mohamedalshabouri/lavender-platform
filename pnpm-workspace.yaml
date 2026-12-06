@@ -1,0 +1,8 @@
+packages:
+  - "frontend"
+  - "admin"
+  - "backend"
+allowBuilds:
+  "@parcel/watcher": true
+  "@swc/core": true
+  esbuild: true
